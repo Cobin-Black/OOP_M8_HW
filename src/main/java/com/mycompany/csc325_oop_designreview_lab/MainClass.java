@@ -39,7 +39,7 @@ public class MainClass {
 
      //Prompting the user to enter in James' GPA
      System.out.print("What is James' GPA? : ");
-     std1.gpa = scnr.nextDouble();
+     std1.setGpa(scnr.nextDouble());
 
      /*
         Changed the new Student to Freshmen to match what is correct.
@@ -49,14 +49,14 @@ public class MainClass {
 
      //Prompting the user to enter in Peter's GPA
      System.out.print("What is Peter's GPA? : ");
-     std2.gpa = scnr.nextDouble();
+     std2.setGpa(scnr.nextDouble());
 
      //Changed the new Student to Senior to match what is correct
      Senior std3 = new Senior("John", (short) 30, 90);
 
      //Prompting the user to enter in John's GPA
      System.out.print("What is John's GPA? : ");
-     std3.gpa = scnr.nextDouble();
+     std3.setGpa(scnr.nextDouble());
 
 
      System.out.println("\n" + std1 + "\n");
