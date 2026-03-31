@@ -23,4 +23,9 @@ public class Senior extends Student{
             this.credits = credits;
         }
     }
+
+    @Override
+    public String toString() {
+        return "Student: " + getName() + ", Age: " + getAge() + ", Credits: " + getCredits();
+    }
 }

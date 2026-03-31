@@ -21,7 +21,6 @@ public class MainClass {
 
 		// ToDo 9: Add a toString method for the Student class
 		// ToDo 10: Add a toString method for the Freshman class
-
         // ToDo 11: Add a toString method for the Senior class
 
         // ToDo 12: Set the gpa of the student using the scanner and user
@@ -31,7 +30,6 @@ public class MainClass {
 
         /*
             Had to cast all the constructors as short for the age because it was inputted as ints.
-            Changed the names of all three objects because there were two names matching.
         */
 		Student std1= new Student("James", (short) 20);
 
@@ -39,15 +37,17 @@ public class MainClass {
             Changed the new Student to Freshmen to match what is correct.
             Changed std1 to just reference the new Freshman call since I think that is what is wanted.
         */
-		std1 = new Freshman("James", (short) 20, 12); // name, age, credits
+		Freshman std2 = new Freshman("James", (short) 20, 12); // name, age, credits
 
          //Changed the new Student to Senior to match what is correct
-        Senior std2 = new Senior("John", (short) 30, 90);
+        Senior std3 = new Senior("John", (short) 30, 90);
 
 		System.out.println(std1);
 
         System.out.println(std2);
 
+        //Added another print statement for the senior object to print
+        System.out.println(std3);
 	}
 
 }

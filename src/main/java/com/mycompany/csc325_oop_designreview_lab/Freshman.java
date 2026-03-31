@@ -19,4 +19,9 @@ public class Freshman extends Student{
     public void setCredits(int credits) {
         this.credits = credits;
     }
+
+    @Override
+    public String toString() {
+        return "Student: " + getName() + ", Age: " + ", Credits: " + getCredits();
+    }
 }

@@ -50,4 +50,11 @@ public class Student extends Human{
         this.gpa = gpa;
     }
     //#endregion
+
+
+    //Added a toString method, this is for printing out the student information
+    @Override
+    public String toString() {
+        return "Student: " + getName() + ", Age: " + getAge();
+    }
 }
