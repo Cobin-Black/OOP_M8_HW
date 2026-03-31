@@ -24,8 +24,12 @@ public class Senior extends Student{
         }
     }
 
+    //toString to help show all the information of the Senior object that is made
     @Override
     public String toString() {
-        return "Student: " + getName() + ", Age: " + getAge() + ", Credits: " + getCredits();
+        return "Student: " + getName()
+                + "\nAge: " + getAge()
+                + "\nCredits: " + getCredits()
+                + "\nGPA: " + getGpa();
     }
 }

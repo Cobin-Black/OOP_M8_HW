@@ -55,6 +55,8 @@ public class Student extends Human{
     //Added a toString method, this is for printing out the student information
     @Override
     public String toString() {
-        return "Student: " + getName() + ", Age: " + getAge();
+        return "Student: " + getName()
+                + "\nAge: " + getAge()
+                + "\nGPA: " + getGpa();
     }
 }

@@ -20,8 +20,12 @@ public class Freshman extends Student{
         this.credits = credits;
     }
 
+    //toString to help show all the information of the Freshman object that is made
     @Override
     public String toString() {
-        return "Student: " + getName() + ", Age: " + ", Credits: " + getCredits();
+        return "Student: " + getName()
+                + "\nAge: " + getAge()
+                + "\nCredits: " + getCredits()
+                + "\nGPA: " + getGpa();
     }
 }
