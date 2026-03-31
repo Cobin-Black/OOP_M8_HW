@@ -37,11 +37,12 @@ public class MainClass {
 
         /*
             Changed the new Student to Freshmen to match what is correct.
+            Changed std1 to just reference the new Freshman call since I think that is what is wanted.
         */
-		Freshman std2= new Freshman("James", (short) 20, 12); // name, age, credits
+		std1 = new Freshman("James", (short) 20, 12); // name, age, credits
 
          //Changed the new Student to Senior to match what is correct
-        Senior std3 = new Senior("John", (short) 30, 90);
+        Senior std2 = new Senior("John", (short) 30, 90);
 
 		System.out.println(std1);
 
