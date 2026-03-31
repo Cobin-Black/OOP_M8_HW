@@ -19,7 +19,7 @@ package com.mycompany.csc325_oop_designreview_lab;
 public class Student extends Human{
 
     //Variable for gpa calculations. Made it double to be safe
-    private double gpa;
+    public double gpa;
 
     public Student(String name, short age) {
         super(name, age); //Had to use super because it needed to refer to the base class Human
