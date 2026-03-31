@@ -18,10 +18,18 @@ package com.mycompany.csc325_oop_designreview_lab;
 // ToDo 4: Add comments to your code
 public class Student extends Human{
 
+    //Variable for gpa calculations. Made it double to be safe
+    private double gpa;
+
     public Student(String name, short age) {
-        super(name, age);
+        super(name, age); //Had to use super because it needed to refer to the base class Human
     }
 
+    //#region Override Getters/Setters
+
+    /*
+        Had to call override on these two functions because they are abstract in the Human class
+    */
     @Override
     public String getAddress() {
         return "";
@@ -31,4 +39,15 @@ public class Student extends Human{
     public void setAddress(String address) {
 
     }
+    //#endregion
+
+    //#region Non-Override Getters/Setters
+    public double getGpa() {
+        return gpa;
+    }
+
+    public void setGpa(double gpa) {
+        this.gpa = gpa;
+    }
+    //#endregion
 }
