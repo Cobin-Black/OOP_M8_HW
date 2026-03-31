@@ -29,10 +29,18 @@ public class MainClass {
 
         // ToDo 13: add comments and explain your code
 
+        /*
+            Had to cast all the constructors as short for the age because it was inputted as ints.
+            Changed the names of all three objects because there were two names matching.
+        */
 		Student std1= new Student("James", (short) 20);
 
+        /*
+            Changed the new Student to Freshmen to match what is correct.
+        */
 		Freshman std2= new Freshman("James", (short) 20, 12); // name, age, credits
 
+         //Changed the new Student to Senior to match what is correct
         Senior std3 = new Senior("John", (short) 30, 90);
 
 		System.out.println(std1);
